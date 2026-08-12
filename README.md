@@ -22,7 +22,7 @@
 ## 🛠 Tech Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,django,tailwind,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,django,python,tailwind,git,github,vscode" />
 </p>
 
 ---
