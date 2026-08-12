@@ -30,11 +30,8 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=smsanaullah&show_icons=true&theme=tokyonight&border_radius=10" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smsanaullah&layout=compact&theme=tokyonight&border_radius=10" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=smsanaullah&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=smsanaullah&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
 </p>
 
 ---
